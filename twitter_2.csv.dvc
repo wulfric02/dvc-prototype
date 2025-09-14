@@ -1,0 +1,5 @@
+outs:
+- md5: 70c88d8d52126615c99782bf1a87c01d
+  size: 14065
+  hash: md5
+  path: twitter_2.csv
